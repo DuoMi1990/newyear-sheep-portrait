@@ -1,0 +1,7 @@
+interface:
+  display_name: "新年羊咩写真"
+  short_description: "用你的照片生成一整组喜庆新年羊咩写真"
+  default_prompt: "使用 $newyear-sheep-portrait 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true
